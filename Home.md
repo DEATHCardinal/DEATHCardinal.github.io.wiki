@@ -1,5 +1,5 @@
 Welcome to the DEATHCardinal.github.io wiki!
-{|class="wikitable sortable"
+{{|class="wikitable sortable"
 |-
 ! 精灵 !! 空间震规模 !! 灵装 !! 天使<ref>反转体状态为魔王</ref> !! 综合危险度 !! 力量 !! 耐力 !! 灵力 !! 敏捷 !! 智力<ref> 即INT, 指魔法攻击力</ref>!! 五围
 |-
